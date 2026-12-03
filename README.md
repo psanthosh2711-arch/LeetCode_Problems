@@ -93,4 +93,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->

@@ -69,6 +69,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0009-palindrome-number/) | Easy |
 | [0189-rotate-array](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0189-rotate-array/) | Medium |
@@ -97,4 +98,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0175-combine-two-tables/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->

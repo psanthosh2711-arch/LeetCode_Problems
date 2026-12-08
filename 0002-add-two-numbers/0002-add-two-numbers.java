@@ -10,7 +10,7 @@
  */
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        ListNode temp1=l1;
+      /*  ListNode temp1=l1;
         ListNode temp2=l2;
         ListNode head=null;
         ListNode temp=null;
@@ -72,6 +72,35 @@ class Solution {
             temp=temp.next;
             carry=carry/10;
         }
-        return head;
+        return head;*/
+        int carry=0;
+        int sum=0;
+        ListNode dummy=new ListNode(0,null);
+        ListNode curr=dummy;
+        ListNode temp1=l1;
+        ListNode temp2=l2;
+        while(temp1!=null || temp2!=null){
+            if(temp1!=null){
+                sum=sum+temp1.val;
+                temp1=temp1.next;
+            }
+            if(temp2!=null){
+                sum=sum+temp2.val;
+                temp2=temp2.next;
+            }
+            sum=sum+carry;
+            ListNode d=new ListNode(sum%10,null);
+            curr.next=d;
+            curr=d;
+            carry=sum/10;
+            sum=0;
+        }
+        while(carry!=0){
+            ListNode t=new ListNode(carry%10,null);
+            carry=carry/10;
+            curr.next=t;
+            curr=t;
+        }
+        return dummy.next;
     }
 }

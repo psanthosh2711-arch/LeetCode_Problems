@@ -102,6 +102,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0328-odd-even-linked-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |

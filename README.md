@@ -99,6 +99,7 @@
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0175-combine-two-tables/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
+| [1148-article-views-i](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/1148-article-views-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |

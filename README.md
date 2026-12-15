@@ -17,6 +17,7 @@
 | [0189-rotate-array](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0283-move-zeroes/) | Easy |
+| [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0704-binary-search/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
@@ -30,6 +31,7 @@
 | [0075-sort-colors](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0075-sort-colors/) | Medium |
 | [0189-rotate-array](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0283-move-zeroes/) | Easy |
+| [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -55,6 +57,7 @@
 | [0169-majority-element](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0389-find-the-difference/) | Easy |
+| [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +97,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,4 +145,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->

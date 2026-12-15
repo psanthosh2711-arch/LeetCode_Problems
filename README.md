@@ -20,6 +20,7 @@
 | [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0704-binary-search/) | Easy |
+| [0860-lemonade-change](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0860-lemonade-change/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -98,6 +99,7 @@
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
+| [0860-lemonade-change](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0860-lemonade-change/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |

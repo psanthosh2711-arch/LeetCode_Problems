@@ -138,6 +138,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0547-number-of-provinces](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0547-number-of-provinces/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -149,8 +150,17 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0547-number-of-provinces/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0455-assign-cookies/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0547-number-of-provinces/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0547-number-of-provinces/) | Medium |
 <!---LeetCode Topics End-->

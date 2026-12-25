@@ -118,11 +118,13 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0206-reverse-linked-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0206-reverse-linked-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0206-reverse-linked-list/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |

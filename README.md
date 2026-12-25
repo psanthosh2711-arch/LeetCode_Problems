@@ -28,6 +28,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0075-sort-colors/) | Medium |
@@ -116,6 +117,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0002-add-two-numbers/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/psanthosh2711-arch/LeetCode_Problems/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
